@@ -1,0 +1,98 @@
+
+/* ===== SPAMSLEUTH THEME ===== */
+
+.stApp {
+    background: #0B1120;
+    color: #E2E8F0;
+    font-family: "Inter", sans-serif;
+}
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Main title */
+h1 {
+    color: #F8FAFC !important;
+    font-size: 2.5rem !important;
+    font-weight: 800 !important;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #F1F5F9 !important;
+}
+
+/* Subtitle and normal text */
+p, label {
+    color: #CBD5E1 !important;
+}
+
+/* Text area */
+.stTextArea textarea {
+    background: #151F32 !important;
+    color: #F8FAFC !important;
+    border: 1px solid #334155 !important;
+    border-radius: 12px !important;
+    padding: 15px !important;
+    font-size: 15px !important;
+}
+
+.stTextArea textarea:focus {
+    border: 1px solid #22D3EE !important;
+    box-shadow: 0 0 0 1px #22D3EE !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: #0891B2 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.65rem 1.5rem !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button:hover {
+    background: #06B6D4 !important;
+    transform: translateY(-2px);
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #151F32;
+    border: 1px solid #263449;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #22D3EE !important;
+    font-size: 1.8rem !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94A3B8 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #111827;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: #263449 !important;
+}
+
+/* Hide Streamlit footer */
+footer {
+    visibility: hidden;
+}
