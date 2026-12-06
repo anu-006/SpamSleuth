@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 import pickle
 import string
-import nltk
+import nltk 
 import mlxtend
 
 from pathlib import Path
@@ -12,6 +12,10 @@ from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 
+
+nltk.download("stopwords", quiet=True)
+nltk.download("punkt", quiet=True)
+nltk.download("punkt_tab", quiet=True)
 
 # -----------------------------------------
 # INITIALIZE SESSION STATE
