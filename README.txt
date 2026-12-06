@@ -4,6 +4,8 @@ A machine learning project that classifies SMS messages as **Spam** or **Ham (No
 
 The project explores text preprocessing, exploratory data analysis, TF-IDF feature extraction, model comparison, and evaluation using metrics beyond accuracy. It also includes a Streamlit interface for testing SMS messages.
 
+🚀 **Live Demo:** [Try SpamSleuth](https://anu-006-spamsleuth-app-ftwnla.streamlit.app/)
+
 ## Project Overview
 
 Spam messages can contain unwanted advertisements, suspicious links, and potentially fraudulent offers. SpamSleuth aims to automatically identify such messages using machine learning.
