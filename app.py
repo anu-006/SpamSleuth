@@ -4,6 +4,7 @@ import pandas as pd
 import pickle
 import string
 import nltk
+import mlxtend
 
 from pathlib import Path
 from datetime import datetime
@@ -60,16 +61,13 @@ load_css()
 @st.cache_resource
 def load_models():
 
-    with open("models/tf_idf.pkl", "rb") as file:
-        tf_idf = pickle.load(file)
-
     with open("models/model.pkl", "rb") as file:
         model = pickle.load(file)
 
-    return tf_idf, model
+    return  model
 
 
-tf_idf, model = load_models()
+model = load_models()
 
 
 # -----------------------------------------
@@ -169,15 +167,11 @@ with tab1:
 
             else:
 
-                # TF-IDF vectorization
-
-                vectorized = tf_idf.transform([transformed_text])
-
                 # Prediction
 
-                prediction = model.predict(vectorized)[0]
+                prediction = model.predict([transformed_text])[0]
 
-                probability = model.predict_proba(vectorized)[0]
+                probability = model.predict_proba([transformed_text])[0]
 
                 spam = list(model.classes_).index(1)
 
@@ -225,11 +219,11 @@ with tab1:
 
         if result["Prediction"] == "Spam":
 
-            st.error("🚨 Spam Message Detected")
+            st.error("Spam Message Detected")
 
         else:
 
-            st.success("✅ Legitimate Message")
+            st.success("Legitimate Message")
 
         col1, col2 = st.columns(2)
 
